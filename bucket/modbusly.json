@@ -1,0 +1,38 @@
+{
+  "version": "0.1.0",
+  "description": "Cross-platform graphical Modbus TCP client and diagnostic tool",
+  "homepage": "https://github.com/emanuel-sonnek/modbusly",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/emanuel-sonnek/modbusly/releases/download/v0.1.0/modbusly_0.1.0_windows_amd64.zip",
+      "hash": "a4349e3ed829d00f469cfcf470aed52d6c8922f7132fcc1365f9d3f38b3f5b91",
+      "extract_dir": "modbusly_0.1.0_windows_amd64"
+    },
+    "arm64": {
+      "url": "https://github.com/emanuel-sonnek/modbusly/releases/download/v0.1.0/modbusly_0.1.0_windows_arm64.zip",
+      "hash": "bb63a0086251075f673e08beafbfc28c7de99538928dbbc69367e4307d790892",
+      "extract_dir": "modbusly_0.1.0_windows_arm64"
+    }
+  },
+  "bin": "modbusly.exe",
+  "shortcuts": [["modbusly.exe", "Modbusly"]],
+  "checkver": {
+    "github": "https://github.com/emanuel-sonnek/modbusly"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/emanuel-sonnek/modbusly/releases/download/v$version/modbusly_$version_windows_amd64.zip",
+        "extract_dir": "modbusly_$version_windows_amd64"
+      },
+      "arm64": {
+        "url": "https://github.com/emanuel-sonnek/modbusly/releases/download/v$version/modbusly_$version_windows_arm64.zip",
+        "extract_dir": "modbusly_$version_windows_arm64"
+      }
+    },
+    "hash": {
+      "url": "https://github.com/emanuel-sonnek/modbusly/releases/download/v$version/checksums.txt"
+    }
+  }
+}
